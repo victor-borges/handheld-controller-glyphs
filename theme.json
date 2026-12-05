@@ -168,6 +168,16 @@
           "themes/shared/l4-r4.css": [],
           "themes/shared/hide-l5-r5.css": []
         },
+        "GPD Win 5": {
+          "themes/gpd/win-5.css": [],
+          "themes/shared/controller-image.css": [],
+          "themes/shared/face-buttons.css": [],
+          "themes/shared/ps-dpad.css": [],
+          "themes/shared/sticks.css": [],
+          "themes/shared/ps-shoulder-buttons.css": [],
+          "themes/shared/l4-r4.css": [],
+          "themes/shared/hide-l5-r5.css": []
+        },
         "GPD Win Mini": {
           "themes/gpd/win-mini.css": [],
           "themes/shared/controller-image.css": [],
