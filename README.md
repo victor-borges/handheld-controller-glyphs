@@ -26,6 +26,7 @@ A theme that changes the default controller glyphs to ones that match the handhe
  - GPD
    - Win 3
    - Win 4
+   - Win 5
    - Win Mini
    - Win Max 2
  - Lenovo
